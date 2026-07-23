@@ -1,0 +1,47 @@
+name: SuperCameraAddress
+options:
+  bundleIdPrefix: com.tokyonasu
+  deploymentTarget:
+    iOS: "16.0"
+  defaultConfig: Release
+
+configs:
+  Debug: debug
+  Release: release
+
+targets:
+  SuperCameraAddress:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: SuperCameraAddress
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tokyonasu.SuperCameraAddress
+        MARKETING_VERSION: 1.0
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES
+        GENERATE_INFOPLIST_FILE: YES
+        DEVELOPMENT_TEAM: 83VGKGSQUH
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: SuperCameraAddress/Info.plist
+      properties:
+        CFBundleName: SuperCameraAddr
+        CFBundleDisplayName: スーパーCameraAddress
+        CFBundleIconName: AppIcon
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSCameraUsageDescription: "写真を撮影し、住所や位置情報スタンプを焼き込むためにカメラを使用します。"
+        NSLocationWhenInUseUsageDescription: "住所・緯度経度・標高・方位・天候・最寄り施設を写真に焼き込むために位置情報を使用します。"
+        NSPhotoLibraryAddUsageDescription: "位置情報スタンプ付きの写真をフォトライブラリに保存します。"

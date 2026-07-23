@@ -1,0 +1,10 @@
+.omc/
+build/
+DerivedData/
+*.xcodeproj
+*.xcarchive
+*.ipa
+*.p8
+*.p12
+.DS_Store
+create_*.png
